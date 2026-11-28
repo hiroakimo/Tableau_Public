@@ -45,7 +45,7 @@ body {
 .sw-now { background: var(--grey); }
 .sw-sim { background: var(--accent-soft); border: 1px solid var(--accent); }
 
-.chart { max-height: 520px; overflow-y: auto; }
+.chart { max-height: 520px; overflow-y: auto; overflow-x: hidden; scrollbar-gutter: stable; }
 .chart svg { display: block; }
 .chart .axis { font-size: 11px; fill: var(--muted); }
 .chart .lab { font-size: 12px; fill: var(--ink); }
