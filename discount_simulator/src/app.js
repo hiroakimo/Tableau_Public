@@ -244,7 +244,7 @@
     ui.chart.textContent = '';
     if (!prefs.length) { ui.chart.appendChild(el('p', null, 'データがありません')); return; }
     var rowH = 22, labelW = 84, valueW = 96, padTop = 22;
-    var width = Math.max(420, ui.chart.clientWidth || 640);
+    var width = Math.max(320, ui.chart.clientWidth || 640);
     var plotW = width - labelW - valueW - 10;
     var height = padTop + prefs.length * rowH + 6;
 
